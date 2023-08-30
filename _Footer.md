@@ -1,6 +1,6 @@
-# Modlist
+# **Modlist**
 
-## Here is the full list of mods used in the 2.0 version of The Haunted House SMP (With respective links to their pages included! Enjoy <3 )
+**## Here is the full list of mods used in the 2.0 version of The Haunted House SMP (With respective links to their pages included! Enjoy <3 )**
 
 - [**3D Skin Layers**](https://modrinth.com/mod/3dskinlayers) - Render the player skin layer in 3d!
 - [**A Cute Little Crock Pot**](https://modrinth.com/mod/a-cute-little-crock-pot) - Fire. Water. Food.
